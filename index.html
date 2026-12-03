@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pizarra táctica - Mister Mind</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --pitch-dark:#033024;
@@ -18,13 +18,13 @@
     --danger:#c0503f;
   }
   *{box-sizing:border-box;}
-  html,body{margin:0;height:100%;background:var(--pitch-dark);font-family:'Poppins',sans-serif;color:var(--chalk);overflow:hidden;}
+  html,body{margin:0;height:100%;background:var(--pitch-dark);font-family:'Google Sans',sans-serif;color:var(--chalk);overflow:hidden;}
   .top-nav{
     height:42px;flex:0 0 42px;background:#022720;border-bottom:2px solid var(--line);
     display:flex;align-items:center;gap:6px;padding:0 14px;
   }
   .nav-tab{
-    background:transparent;border:none;color:rgba(244,241,232,.55);font-family:'Poppins';font-weight:600;
+    background:transparent;border:none;color:rgba(244,241,232,.55);font-family:'Google Sans',sans-serif;font-weight:600;
     font-size:13px;padding:8px 14px;border-radius:7px 7px 0 0;cursor:pointer;transition:.15s;
   }
   .nav-tab:hover{background:rgba(255,255,255,.06);color:var(--chalk);}
@@ -39,17 +39,17 @@
   }
   .brand{display:flex;align-items:center;gap:9px;white-space:nowrap;}
   .brand img{height:32px;width:auto;display:block;border-radius:6px;}
-  .brand span{font-family:'Poppins',sans-serif;font-weight:600;font-size:16px;letter-spacing:.2px;}
+  .brand span{font-family:'Google Sans',sans-serif;font-weight:600;font-size:16px;letter-spacing:.2px;}
   #exerciseTitle{
     background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:7px;
-    color:var(--chalk);padding:9px 12px;font-family:'Poppins';font-size:14px;width:240px;
+    color:var(--chalk);padding:9px 12px;font-family:'Google Sans',sans-serif;font-size:14px;width:240px;
   }
   #exerciseTitle::placeholder{color:rgba(244,241,232,.4);}
   #exerciseTitle:focus{outline:none;border-color:var(--accent);}
   .header-actions{margin-left:auto;display:flex;gap:8px;}
   .btn{
     background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--chalk);
-    padding:9px 14px;border-radius:7px;font-family:'Poppins';font-size:13px;font-weight:600;
+    padding:9px 14px;border-radius:7px;font-family:'Google Sans',sans-serif;font-size:13px;font-weight:600;
     cursor:pointer;display:flex;align-items:center;gap:6px;transition:.15s;
     text-decoration:none;white-space:nowrap;flex-shrink:0;
   }
@@ -62,28 +62,28 @@
     display:flex;align-items:center;justify-content:center;gap:10px;padding:0 14px;
   }
   .app-footer img{height:16px;width:auto;display:block;opacity:.85;}
-  .app-footer span{font-family:'Poppins',sans-serif;font-size:11px;color:rgba(244,241,232,.55);letter-spacing:.2px;}
+  .app-footer span{font-family:'Google Sans',sans-serif;font-size:11px;color:rgba(244,241,232,.55);letter-spacing:.2px;}
   aside.tools, aside.props{
     width:216px;flex:0 0 216px;background:var(--panel);overflow-y:auto;padding:14px 14px 26px;
   }
   aside.tools{border-right:2px solid var(--line);}
   aside.props{border-left:2px solid var(--line);}
   .section-title{
-    font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;
+    font-family:'Google Sans',sans-serif;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;
     color:var(--accent);margin:18px 0 9px;
   }
   .section-title:first-child{margin-top:0;}
   .subrow{display:flex;gap:6px;flex-wrap:wrap;}
   .toggle-btn{
     flex:1;min-width:60px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--chalk);
-    padding:8px 4px;border-radius:7px;font-size:12px;font-family:'Poppins';font-weight:500;cursor:pointer;
+    padding:8px 4px;border-radius:7px;font-size:12px;font-family:'Google Sans',sans-serif;font-weight:500;cursor:pointer;
   }
   .toggle-btn.active{background:var(--accent);border-color:var(--accent);color:var(--panel);font-weight:700;}
   .tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;}
   .tool-btn{
     background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;
     padding:9px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;
-    color:var(--chalk);font-size:10.5px;font-family:'Poppins';font-weight:500;transition:.12s;line-height:1.2;
+    color:var(--chalk);font-size:10.5px;font-family:'Google Sans',sans-serif;font-weight:500;transition:.12s;line-height:1.2;
   }
   .tool-btn.wide{grid-column:span 2;flex-direction:row;justify-content:center;}
   .tool-btn:hover{background:rgba(255,255,255,.09);}
@@ -108,14 +108,14 @@
   .props-row{display:flex;gap:8px;margin-bottom:10px;}
   .chip-btn{
     flex:1;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--chalk);
-    padding:8px 6px;border-radius:7px;font-size:12px;cursor:pointer;font-family:'Poppins';font-weight:500;
+    padding:8px 6px;border-radius:7px;font-size:12px;cursor:pointer;font-family:'Google Sans',sans-serif;font-weight:500;
   }
   .chip-btn:hover{background:rgba(255,255,255,.1);}
   .chip-btn.danger{color:#ffb4a6;border-color:var(--danger);}
   .chip-btn.danger:hover{background:rgba(192,80,63,.2);}
   .chip-btn.active{background:var(--accent);border-color:var(--accent);color:var(--panel);font-weight:700;}
   .field-label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:rgba(244,241,232,.55);margin:12px 0 5px;}
-  .text-input{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:6px;color:var(--chalk);padding:8px 10px;font-family:'Poppins';font-size:13px;}
+  .text-input{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:6px;color:var(--chalk);padding:8px 10px;font-family:'Google Sans',sans-serif;font-size:13px;}
   .text-input:focus{outline:none;border-color:var(--accent);}
   .text-input::placeholder{color:rgba(244,241,232,.35);}
   .color-input{width:100%;height:34px;border:1px solid var(--line);border-radius:6px;background:none;cursor:pointer;padding:2px;}
@@ -132,13 +132,13 @@
   .session-page-wrap{flex:1;overflow-y:auto;padding:28px 16px 60px;background:var(--pitch-dark);}
   .session-sheet{
     width:850px;max-width:100%;margin:0 auto;background:#ffffff;color:#1a1a1a;
-    border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.5);padding:34px 40px;font-family:'Poppins',sans-serif;
+    border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.5);padding:34px 40px;font-family:'Google Sans',sans-serif;
   }
   .sheet-header{display:flex;gap:18px;align-items:flex-start;border-bottom:2px solid #045941;padding-bottom:16px;margin-bottom:20px;}
   .sheet-logo{height:34px;width:auto;flex:0 0 auto;margin-top:4px;}
   .sheet-header-fields{flex:1;min-width:0;}
   .sheet-input{
-    border:1px dashed transparent;background:transparent;font-family:'Poppins',sans-serif;color:#1a1a1a;
+    border:1px dashed transparent;background:transparent;font-family:'Google Sans',sans-serif;color:#1a1a1a;
     padding:3px 4px;border-radius:4px;width:100%;
   }
   .sheet-input:hover, .sheet-input:focus{border-color:#bbb;outline:none;background:#fafafa;}
@@ -205,7 +205,7 @@
 
 <main>
   <aside class="tools">
-    <div class="section-title">Campo</div>
+    <div class="section-title">Campograma</div>
     <div class="subrow">
       <button class="toggle-btn active" data-variant="completo">Completo</button>
       <button class="toggle-btn" data-variant="medio">Medio campo</button>
@@ -222,7 +222,6 @@
       <button class="tool-btn" data-tool="player-d"><span class="tool-icon dot" style="background:#f4f1e8;"></span>Equipo D</button>
       <button class="tool-btn" data-tool="keeper"><span class="tool-icon">🧤</span>Portero</button>
       <button class="tool-btn" data-tool="coach"><span class="tool-icon dot" style="background:#161616;border-color:#BCF285;"></span>Entrenador</button>
-      <button class="tool-btn wide" data-tool="alevin"><span class="tool-icon" style="font-size:14px;">▭</span>Jugador por nombre</button>
       <button class="tool-btn" data-tool="cone"><span class="tool-icon" style="color:#f4a261;">▲</span>Cono</button>
       <button class="tool-btn" data-tool="flat"><span class="tool-icon" style="color:#f4a261;">◎</span>Plana</button>
       <button class="tool-btn" data-tool="cone-pole"><span class="tool-icon">🧍</span>Muñeco</button>
@@ -238,7 +237,7 @@
       <button class="tool-btn" data-tool="arrow-pass"><span class="tool-icon">→</span>Pase</button>
       <button class="tool-btn" data-tool="arrow-dribble"><span class="tool-icon">↝</span>Conducción</button>
       <button class="tool-btn" data-tool="line-free"><span class="tool-icon">∿</span>Línea libre</button>
-      <button class="tool-btn wide" data-tool="text"><span class="tool-icon" style="font-family:'Poppins';font-weight:700;">T</span>Texto</button>
+      <button class="tool-btn wide" data-tool="text"><span class="tool-icon" style="font-family:'Google Sans',sans-serif;font-weight:700;">T</span>Texto</button>
     </div>
     <p class="hint">Clic para colocar jugadores, conos, porterías, balón, picas o texto. Arrastra para dibujar zonas y flechas. Con «Línea libre» ve haciendo clic para añadir puntos y pulsa Enter o doble clic para terminar — luego arrastra cada punto para curvarla. Tecla V = Mover/Seleccionar. Mantén clic derecho y arrastra (o clic en vacío) para seleccionar varios elementos a la vez. Supr para borrar el seleccionado.</p>
   </aside>
@@ -361,7 +360,9 @@ let idCounter = 1;
 let history = [];
 let dragging = null;       // {obj, orig, startX, startY}
 let groupDragging = null;  // {ids, origs, startX, startY} para mover selección múltiple
-let pointDragging = null;  // {obj, index} para editar puntos de línea libre
+let pointDragging = null;
+let endDragging = null;    // {obj, end:0|1} para estirar/encoger flechas y delimitadores por sus extremos
+const HANDLE_HIT = 11;     // radio (px de lienzo) para agarrar un extremo/punto  // {obj, index} para editar puntos de línea libre
 let draft = null;          // objeto en construcción (zona/flecha/línea libre)
 let marquee = null;        // {x1,y1,x2,y2} selección rectangular con clic derecho o clic en vacío
 let activeGuides = [];     // guías de alineación visibles durante el arrastre
@@ -549,7 +550,7 @@ function distToSegment(px,py,x1,y1,x2,y2){
   return Math.hypot(px-cx, py-cy);
 }
 function measureTextWidth(o){
-  ctx.font = `600 ${o.size}px Poppins, sans-serif`;
+  ctx.font = `600 ${o.size}px 'Google Sans', sans-serif`;
   return ctx.measureText(o.content).width;
 }
 
@@ -586,6 +587,7 @@ function createObjectAt(tool, x, y){
   else if(tool==='ball'){ o.type='ball'; o.variant=lastProp(tool,'variant','g1'); o.scale=lastProp(tool,'scale',0.64); }
   else if(tool==='pica'){ o.type='pica'; o.rotation=lastProp(tool,'rotation',0); o.length=lastProp(tool,'length',44); o.color=lastProp(tool,'color','#f4a261'); }
   else if(tool==='text'){ o.type='text'; o.content='Texto'; o.color=lastProp(tool,'color','#f4f1e8'); o.size=lastProp(tool,'size',22); }
+  if(o.type==='player' || o.type==='coach'){ o.figure=lastProp(tool,'figure','ficha'); o.name=''; o.facing=lastProp(tool,'facing',0); }
   return o;
 }
 
@@ -598,8 +600,8 @@ function hitTest(x,y){
 }
 function pointInObject(o,x,y){
   switch(o.type){
-    case 'player': return Math.hypot(x-o.x,y-o.y) <= PLAYER_R*(o.scale||1)+3;
-    case 'coach': return Math.hypot(x-o.x,y-o.y) <= COACH_R*(o.scale||1)+3;
+    case 'player':
+    case 'coach': return pointInFigure(o, x, y);
     case 'alevin': { const w=ALEVIN_SIZE.w*(o.scale||1), h=ALEVIN_SIZE.h*(o.scale||1); return x>=o.x-w/2-3 && x<=o.x+w/2+3 && y>=o.y-h/2-3 && y<=o.y+h/2+3; }
     case 'cone': return Math.hypot(x-o.x,y-o.y) <= CONE_R+5+(o.poleTop?12:0);
     case 'flat': return Math.hypot(x-o.x,y-o.y) <= 11;
@@ -746,28 +748,159 @@ function drawSmoothPath(points, color, dashed){
   ctx.stroke();
   if(dashed) ctx.setLineDash([]);
 }
+/* ---------- Estilos de ficha para jugadores, porteros y entrenador ---------- */
+const FIGURE_STYLES = [ ['ficha','● Ficha'], ['cenital','◉ Vista cenital'], ['camiseta','👕 Camiseta'], ['nombre','▭ Nombre'] ];
+function figureInfo(o){
+  const isCoach = o.type==='coach';
+  const s = o.scale||1;
+  return {
+    s, isCoach,
+    fig: o.figure||'ficha',
+    r: (isCoach?COACH_R:PLAYER_R)*s,
+    label: isCoach ? (o.letter||'') : (o.number||''),
+    textColor: isCoach ? '#ffffff' : (o.textColor||'#ffffff')
+  };
+}
+function figureFont(weight, px){ return `${weight} ${px}px 'Google Sans', sans-serif`; }
+function pillText(o){
+  const f = figureInfo(o);
+  const parts = [f.label, o.name].filter(Boolean);
+  if(parts.length) return parts.join(' · ');
+  return f.isCoach ? 'Entrenador' : (o.isKeeper ? 'Portero' : 'Jugador');
+}
+function pillMetrics(o){
+  const f = figureInfo(o), ps = f.s*1.4;
+  const h = ALEVIN_SIZE.h*ps*0.8;
+  const fs = Math.max(8, Math.round(11*ps));
+  ctx.save(); ctx.font = figureFont(600, fs); const tw = ctx.measureText(pillText(o)).width; ctx.restore();
+  return { w: Math.max(h*2.2, tw + h*0.9), h, fs };
+}
+function figureBox(o){
+  const f = figureInfo(o), r = f.r;
+  if(f.fig==='camiseta') return { hw:r*1.25, hh:r*1.15 };
+  if(f.fig==='cenital') return { hw:r*1.3, hh:r*1.3 };
+  if(f.fig==='nombre'){ const m=pillMetrics(o); return { hw:m.w/2, hh:m.h/2 }; }
+  return { hw:r, hh:r };
+}
+function captionText(o){
+  const f = figureInfo(o);
+  if(f.fig==='nombre') return '';
+  if(f.fig==='cenital') return [f.label, o.name].filter(Boolean).join(' · ');
+  return o.name || '';
+}
+function captionMetrics(o){
+  const t = captionText(o); if(!t) return null;
+  const f = figureInfo(o), b = figureBox(o);
+  const fs = Math.max(9, Math.round(16*f.s));
+  ctx.save(); ctx.font = figureFont(600, fs); const w = ctx.measureText(t).width; ctx.restore();
+  return { t, fs, w, y: o.y + b.hh + 4 + fs/2 };
+}
+function pointInFigure(o, x, y){
+  const f = figureInfo(o);
+  const cap = captionMetrics(o);
+  if(cap && Math.abs(x-o.x) <= cap.w/2+3 && Math.abs(y-cap.y) <= cap.fs/2+3) return true;
+  if(f.fig==='ficha') return Math.hypot(x-o.x,y-o.y) <= f.r+3;
+  const b = figureBox(o);
+  return Math.abs(x-o.x) <= b.hw+3 && Math.abs(y-o.y) <= b.hh+3;
+}
+function drawFigure(o){
+  const f = figureInfo(o), r = f.r;
+  ctx.save();
+  if(f.fig==='ficha'){
+    drawReliefCircle(o.x, o.y, r, o.color);
+    if(o.isKeeper){ ctx.beginPath(); ctx.arc(o.x,o.y,r+4,0,Math.PI*2); ctx.strokeStyle='#f4f1e8'; ctx.lineWidth=1.5; ctx.stroke(); }
+    if(f.label){
+      ctx.fillStyle=f.textColor; ctx.font=figureFont(700, Math.round((f.isCoach?18:15)*f.s)); ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillText(f.label, o.x, o.y+1);
+    }
+  }
+  else if(f.fig==='cenital'){
+    // Jugador visto desde arriba: hombros, brazos, cabeza y botas (mira hacia "arriba" con orientación 0°)
+    ctx.translate(o.x, o.y); ctx.rotate((o.facing||0)*Math.PI/180);
+    ctx.fillStyle='#1d1d1d';
+    ctx.beginPath(); ctx.ellipse(-r*0.36,-r*0.78,r*0.2,r*0.32,0,0,Math.PI*2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(r*0.36,-r*0.5,r*0.2,r*0.32,0,0,Math.PI*2); ctx.fill();
+    const sleeve = shadeColor(o.color, -0.12);
+    [-1,1].forEach(side=>{
+      ctx.beginPath(); ctx.ellipse(side*r*1.02, r*0.02, r*0.26, r*0.42, side*-0.25, 0, Math.PI*2);
+      ctx.fillStyle=sleeve; ctx.fill(); ctx.strokeStyle='rgba(0,0,0,0.35)'; ctx.lineWidth=1; ctx.stroke();
+    });
+    const g = ctx.createLinearGradient(0,-r*0.6,0,r*0.6);
+    g.addColorStop(0, shadeColor(o.color,0.18)); g.addColorStop(1, shadeColor(o.color,-0.15));
+    ctx.beginPath(); ctx.ellipse(0, r*0.05, r*0.95, r*0.56, 0, 0, Math.PI*2);
+    ctx.fillStyle=g; ctx.fill(); ctx.strokeStyle='rgba(0,0,0,0.4)'; ctx.lineWidth=1.2; ctx.stroke();
+    if(o.isKeeper){ ctx.fillStyle='#f4f1e8'; [-1,1].forEach(side=>{ ctx.beginPath(); ctx.arc(side*r*1.08, -r*0.32, r*0.16, 0, Math.PI*2); ctx.fill(); }); }
+    ctx.beginPath(); ctx.arc(0, -r*0.02, r*0.4, 0, Math.PI*2);
+    ctx.fillStyle='#3a2a1e'; ctx.fill(); ctx.strokeStyle='rgba(0,0,0,0.45)'; ctx.lineWidth=1; ctx.stroke();
+  }
+  else if(f.fig==='camiseta'){
+    ctx.translate(o.x, o.y);
+    const H = r*1.15;
+    ctx.beginPath();
+    ctx.moveTo(-r*0.32,-H);
+    ctx.quadraticCurveTo(0,-H+r*0.32, r*0.32,-H);
+    ctx.lineTo(r*0.78,-H+r*0.12);
+    ctx.lineTo(r*1.25,-r*0.38);
+    ctx.lineTo(r*0.95,-r*0.02);
+    ctx.lineTo(r*0.74,-r*0.24);
+    ctx.lineTo(r*0.74,H);
+    ctx.lineTo(-r*0.74,H);
+    ctx.lineTo(-r*0.74,-r*0.24);
+    ctx.lineTo(-r*0.95,-r*0.02);
+    ctx.lineTo(-r*1.25,-r*0.38);
+    ctx.lineTo(-r*0.78,-H+r*0.12);
+    ctx.closePath();
+    const g = ctx.createLinearGradient(-r,-H,r,H);
+    g.addColorStop(0, shadeColor(o.color,0.2)); g.addColorStop(0.55, o.color); g.addColorStop(1, shadeColor(o.color,-0.16));
+    ctx.fillStyle=g; ctx.fill();
+    ctx.strokeStyle='rgba(0,0,0,0.45)'; ctx.lineWidth=1.2; ctx.lineJoin='round'; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-r*0.32,-H); ctx.quadraticCurveTo(0,-H+r*0.32, r*0.32,-H);
+    ctx.strokeStyle=shadeColor(o.color,-0.35); ctx.lineWidth=2; ctx.stroke();
+    if(f.label){
+      ctx.fillStyle=f.textColor; ctx.font=figureFont(700, Math.round((f.isCoach?17:16)*f.s)); ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillText(f.label, 0, r*0.22);
+    }
+  }
+  else if(f.fig==='nombre'){
+    const m = pillMetrics(o), w=m.w, h=m.h, rr=h/2;
+    ctx.beginPath();
+    ctx.moveTo(o.x-w/2+rr, o.y-h/2); ctx.lineTo(o.x+w/2-rr, o.y-h/2);
+    ctx.arc(o.x+w/2-rr, o.y, rr, -Math.PI/2, Math.PI/2);
+    ctx.lineTo(o.x-w/2+rr, o.y+h/2);
+    ctx.arc(o.x-w/2+rr, o.y, rr, Math.PI/2, Math.PI*1.5);
+    ctx.closePath();
+    ctx.fillStyle=o.color; ctx.fill();
+    ctx.strokeStyle= o.isKeeper ? '#f4f1e8' : 'rgba(0,0,0,0.35)'; ctx.lineWidth=1.5; ctx.stroke();
+    ctx.fillStyle=f.textColor; ctx.font=figureFont(600, m.fs); ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.fillText(pillText(o), o.x, o.y+1);
+  }
+  ctx.restore();
+  const cap = captionMetrics(o);
+  if(cap){
+    ctx.save();
+    ctx.font=figureFont(600, cap.fs); ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.lineJoin='round'; ctx.lineWidth=3; ctx.strokeStyle='rgba(0,0,0,0.6)';
+    ctx.strokeText(cap.t, o.x, cap.y);
+    ctx.fillStyle='#ffffff'; ctx.fillText(cap.t, o.x, cap.y);
+    ctx.restore();
+  }
+}
+function figurePropsHtml(obj){
+  const fig = obj.figure||'ficha';
+  let h = `<label class="field-label">Estilo de ficha</label>
+      <div class="props-row" style="flex-wrap:wrap;">` +
+      FIGURE_STYLES.map(([k,l]) => `<button class="chip-btn${fig===k?' active':''}" data-figure="${k}" style="flex:1 1 45%;">${l}</button>`).join('') +
+      `</div>`;
+  if(fig==='cenital') h += `<button class="chip-btn" id="pFacing" style="width:100%;margin-top:6px;">⟳ Orientación (${obj.facing||0}°)</button>`;
+  h += `<label class="field-label">Nombre (opcional)</label>
+      <input id="pName" placeholder="Escribe un nombre" value="${escapeHtml(obj.name||'')}" class="text-input">`;
+  return h;
+}
 function drawObject(o){
   ctx.save();
   switch(o.type){
-    case 'player': {
-      const pr = PLAYER_R * (o.scale||1);
-      drawReliefCircle(o.x, o.y, pr, o.color);
-      if(o.isKeeper){ ctx.beginPath(); ctx.arc(o.x,o.y,pr+4,0,Math.PI*2); ctx.strokeStyle='#f4f1e8'; ctx.lineWidth=1.5; ctx.stroke(); }
-      if(o.number){
-        ctx.fillStyle=o.textColor||'#ffffff'; ctx.font=`700 ${Math.round(15*(o.scale||1))}px Poppins, sans-serif`; ctx.textAlign='center'; ctx.textBaseline='middle';
-        ctx.fillText(o.number, o.x, o.y+1);
-      }
-      break;
-    }
-    case 'coach': {
-      const cr = COACH_R * (o.scale||1);
-      drawReliefCircle(o.x, o.y, cr, o.color);
-      if(o.letter){
-        ctx.fillStyle='#ffffff'; ctx.font=`700 ${Math.round(18*(o.scale||1))}px Poppins, sans-serif`; ctx.textAlign='center'; ctx.textBaseline='middle';
-        ctx.fillText(o.letter, o.x, o.y+1);
-      }
-      break;
-    }
+    case 'player':
+    case 'coach': { drawFigure(o); break; }
     case 'alevin': {
       const w=ALEVIN_SIZE.w*(o.scale||1), h=ALEVIN_SIZE.h*(o.scale||1), r=h/2;
       ctx.beginPath();
@@ -781,8 +914,8 @@ function drawObject(o){
       ctx.strokeStyle='rgba(0,0,0,0.35)'; ctx.lineWidth=1.5; ctx.stroke();
       if(o.name){
         let fontSize=Math.round(11*(o.scale||1));
-        ctx.font=`600 ${fontSize}px Poppins, sans-serif`;
-        while(ctx.measureText(o.name).width > w-10 && fontSize>7){ fontSize--; ctx.font=`600 ${fontSize}px Poppins, sans-serif`; }
+        ctx.font=`600 ${fontSize}px 'Google Sans', sans-serif`;
+        while(ctx.measureText(o.name).width > w-10 && fontSize>7){ fontSize--; ctx.font=`600 ${fontSize}px 'Google Sans', sans-serif`; }
         ctx.fillStyle=o.textColor||'#ffffff'; ctx.textAlign='center'; ctx.textBaseline='middle';
         ctx.fillText(o.name, o.x, o.y+1);
       }
@@ -883,7 +1016,7 @@ function drawObject(o){
       break;
     }
     case 'text': {
-      ctx.fillStyle=o.color; ctx.font=`600 ${o.size}px Poppins, sans-serif`; ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillStyle=o.color; ctx.font=`600 ${o.size}px 'Google Sans', sans-serif`; ctx.textAlign='left'; ctx.textBaseline='top';
       ctx.fillText(o.content, o.x, o.y);
       break;
     }
@@ -923,11 +1056,37 @@ function drawObject(o){
   }
   ctx.restore();
 }
+/* ---------- Tiradores de edición (extremos de flechas/delimitadores, puntos de línea libre) ---------- */
+function drawHandle(x,y){
+  ctx.save(); ctx.setLineDash([]);
+  ctx.beginPath(); ctx.arc(x,y,6,0,Math.PI*2);
+  ctx.fillStyle='#ffffff'; ctx.fill();
+  ctx.lineWidth=2.5; ctx.strokeStyle='#045941'; ctx.stroke();
+  ctx.restore();
+}
+function findHandleAt(o, x, y){
+  if(!o) return null;
+  if(o.type==='arrow' || o.type==='divider'){
+    // si los extremos están muy juntos, gana el más cercano
+    const d1 = Math.hypot(x-o.x1,y-o.y1), d2 = Math.hypot(x-o.x2,y-o.y2);
+    if(Math.min(d1,d2) <= HANDLE_HIT) return { kind:'end', index: d1<=d2 ? 0 : 1 };
+  }
+  if(o.type==='line-free'){
+    for(let i=0;i<o.points.length;i++){
+      if(Math.hypot(x-o.points[i].x,y-o.points[i].y) <= HANDLE_HIT) return { kind:'point', index:i };
+    }
+  }
+  return null;
+}
 function drawSelection(o){
   ctx.save(); ctx.setLineDash([4,3]); ctx.strokeStyle='#BCF285'; ctx.lineWidth=2;
   switch(o.type){
-    case 'player': ctx.beginPath(); ctx.arc(o.x,o.y,PLAYER_R*(o.scale||1)+7,0,Math.PI*2); ctx.stroke(); break;
-    case 'coach': ctx.beginPath(); ctx.arc(o.x,o.y,COACH_R*(o.scale||1)+7,0,Math.PI*2); ctx.stroke(); break;
+    case 'player':
+    case 'coach': {
+      if((o.figure||'ficha')==='ficha'){ ctx.beginPath(); ctx.arc(o.x,o.y,figureInfo(o).r+7,0,Math.PI*2); ctx.stroke(); }
+      else { const b=figureBox(o); ctx.strokeRect(o.x-b.hw-5,o.y-b.hh-5,b.hw*2+10,b.hh*2+10); }
+      break;
+    }
     case 'alevin': { const w=ALEVIN_SIZE.w*(o.scale||1), h=ALEVIN_SIZE.h*(o.scale||1); ctx.strokeRect(o.x-w/2-5,o.y-h/2-5,w+10,h+10); break; }
     case 'cone': ctx.beginPath(); ctx.arc(o.x,o.y,CONE_R+9+(o.poleTop?12:0),0,Math.PI*2); ctx.stroke(); break;
     case 'flat': ctx.beginPath(); ctx.arc(o.x,o.y,15,0,Math.PI*2); ctx.stroke(); break;
@@ -950,13 +1109,10 @@ function drawSelection(o){
     case 'zone-rect': { const rx=o.w<0?o.x+o.w:o.x, ry=o.h<0?o.y+o.h:o.y; ctx.strokeRect(rx-5,ry-5,Math.abs(o.w)+10,Math.abs(o.h)+10); break; }
     case 'arrow':
     case 'divider':
-      ctx.setLineDash([]); ctx.fillStyle='#BCF285';
-      ctx.beginPath(); ctx.arc(o.x1,o.y1,4,0,Math.PI*2); ctx.fill();
-      ctx.beginPath(); ctx.arc(o.x2,o.y2,4,0,Math.PI*2); ctx.fill();
+      drawHandle(o.x1,o.y1); drawHandle(o.x2,o.y2);
       break;
     case 'line-free':
-      ctx.setLineDash([]); ctx.fillStyle='#BCF285';
-      o.points.forEach(p=>{ ctx.beginPath(); ctx.arc(p.x,p.y,4.5,0,Math.PI*2); ctx.fill(); });
+      o.points.forEach(p=>drawHandle(p.x,p.y));
       break;
   }
   ctx.restore();
@@ -1014,7 +1170,7 @@ function renderProps(){
   if(selected.length===0){
     const variantLabels = { completo:'Completo', medio:'Medio campo', libre:'Libre' };
     let html = `<div class="section-title">Propiedades</div>
-      <div class="props-row" style="flex-wrap:wrap;"><span class="chip-btn" style="pointer-events:none;">Campo: ${variantLabels[state.variant]}</span></div>`;
+      <div class="props-row" style="flex-wrap:wrap;"><span class="chip-btn" style="pointer-events:none;">Campograma: ${variantLabels[state.variant]}</span></div>`;
     const overlaysByVariant = {
       completo: [ ['normal','Normal'], ['carriles','Carriles'], ['zonas','Zonas'], ['espacios','Espacios'] ],
       medio: [ ['normal','Normal'], ['carriles','Carriles'], ['espacios','Espacios'] ]
@@ -1055,6 +1211,7 @@ function renderProps(){
 
   if(obj.type==='player'){
     html += `<label class="field-label">${TEAM_LABELS[obj.team]||obj.team}</label>
+      ${figurePropsHtml(obj)}
       <label class="field-label">Número / etiqueta (opcional)</label>
       <input id="pNum" maxlength="2" placeholder="Sin número" value="${escapeHtml(obj.number||'')}" class="text-input">
       <label class="field-label">Tamaño</label>
@@ -1068,6 +1225,7 @@ function renderProps(){
       </div>`;
   } else if(obj.type==='coach'){
     html += `<label class="field-label">Entrenador</label>
+      ${figurePropsHtml(obj)}
       <label class="field-label">Letra (opcional)</label>
       <input id="pLetter" maxlength="2" placeholder="Sin letra" value="${escapeHtml(obj.letter||'')}" class="text-input">
       <label class="field-label">Tamaño</label>
@@ -1168,7 +1326,7 @@ function renderProps(){
       </div>
       <label class="field-label">Color</label>
       <input type="color" id="pColor" value="${obj.color}" class="color-input">
-      <div class="empty-hint">Arrastra cualquiera de los puntos amarillos para curvar la línea.</div>`;
+      <div class="empty-hint">Arrastra cualquiera de los círculos blancos para curvar la línea.</div>`;
   }
   panel.innerHTML = html;
 
@@ -1247,6 +1405,11 @@ function renderProps(){
   if(fillOn) fillOn.addEventListener('click', ()=>{ pushHistory(); obj.noFill=false; rememberProp(tk,{noFill:false}); render(); renderProps(); });
   if(fillOff) fillOff.addEventListener('click', ()=>{ pushHistory(); obj.noFill=true; rememberProp(tk,{noFill:true}); render(); renderProps(); });
   if(poleTopBtn) poleTopBtn.addEventListener('click', ()=>{ pushHistory(); obj.poleTop=!obj.poleTop; rememberProp(tk,{poleTop:obj.poleTop}); render(); renderProps(); });
+  panel.querySelectorAll('[data-figure]').forEach(b => b.addEventListener('click', ()=>{
+    pushHistory(); obj.figure = b.dataset.figure; rememberProp(tk,{figure:obj.figure}); render(); renderProps();
+  }));
+  const facingBtn = document.getElementById('pFacing');
+  if(facingBtn) facingBtn.addEventListener('click', ()=>{ pushHistory(); obj.facing = ((obj.facing||0)+45)%360; rememberProp(tk,{facing:obj.facing}); render(); renderProps(); });
   if(textColorWhite) textColorWhite.addEventListener('click', ()=>{ pushHistory(); obj.textColor='#ffffff'; rememberProp(tk,{textColor:'#ffffff'}); render(); renderProps(); });
   if(textColorBlack) textColorBlack.addEventListener('click', ()=>{ pushHistory(); obj.textColor='#000000'; rememberProp(tk,{textColor:'#000000'}); render(); renderProps(); });
 }
@@ -1301,7 +1464,7 @@ function startTextEdit(obj){
   input.type='text'; input.value=obj.content; input.className='text-edit-overlay';
   input.style.left = (obj.x*scale) + 'px';
   input.style.top = (obj.y*scale - 2) + 'px';
-  input.style.font = `600 ${Math.max(12,obj.size*scale)}px Poppins, sans-serif`;
+  input.style.font = `600 ${Math.max(12,obj.size*scale)}px 'Google Sans', sans-serif`;
   input.style.color = obj.color;
   stage.appendChild(input);
   input.focus(); input.select();
@@ -1337,11 +1500,18 @@ canvas.addEventListener('mousedown', e => {
   if(tool==='select'){
     if(e.button!==0) return;
     const selected = getSelectedObjects();
+    const handleHit = selected.length===1 ? findHandleAt(selected[0], x, y) : null;
+    if(handleHit && handleHit.kind==='end'){
+      pushHistory();
+      endDragging = { obj:selected[0], end:handleHit.index };
+      render();
+      return;
+    }
     if(selected.length===1 && selected[0].type==='line-free'){
       const selObj = selected[0];
       for(let i=0;i<selObj.points.length;i++){
         const p = selObj.points[i];
-        if(Math.hypot(x-p.x,y-p.y) <= 9){
+        if(Math.hypot(x-p.x,y-p.y) <= HANDLE_HIT){
           pushHistory();
           pointDragging = { obj:selObj, index:i };
           return;
@@ -1435,6 +1605,24 @@ canvas.addEventListener('mousemove', e => {
     render();
     return;
   }
+  if(endDragging){
+    const o = endDragging.obj;
+    const k = endDragging.end===0 ? '1' : '2', fixedK = endDragging.end===0 ? '2' : '1';
+    const fx = o['x'+fixedK], fy = o['y'+fixedK];
+    let s;
+    if(e.shiftKey){
+      // Shift: fija el ángulo en pasos de 45° respecto al extremo que no se mueve
+      const dx = x-fx, dy = y-fy, len = Math.hypot(dx,dy);
+      const ang = Math.round(Math.atan2(dy,dx)/(Math.PI/4))*(Math.PI/4);
+      s = { x:fx+Math.cos(ang)*len, y:fy+Math.sin(ang)*len, guides:[] };
+    } else {
+      s = applySnap(x, y, o.id);
+    }
+    o['x'+k] = s.x; o['y'+k] = s.y;
+    activeGuides = s.guides;
+    render();
+    return;
+  }
   if(pointDragging){
     const s = applySnap(x, y, pointDragging.obj.id);
     pointDragging.obj.points[pointDragging.index] = {x:s.x, y:s.y};
@@ -1506,6 +1694,15 @@ canvas.addEventListener('mousemove', e => {
   }
 });
 
+canvas.addEventListener('mousemove', e => {
+  if(state.tool!=='select' || dragging || groupDragging || marquee){ return; }
+  if(endDragging || pointDragging){ canvas.style.cursor='grabbing'; return; }
+  const {x,y} = getPos(e);
+  const sel = getSelectedObjects();
+  const h = sel.length===1 ? findHandleAt(sel[0], x, y) : null;
+  canvas.style.cursor = h ? 'grab' : '';
+});
+
 window.addEventListener('mouseup', () => {
   if(marquee){
     const rx1=Math.min(marquee.x1,marquee.x2), rx2=Math.max(marquee.x1,marquee.x2);
@@ -1516,6 +1713,7 @@ window.addEventListener('mouseup', () => {
     return;
   }
   if(groupDragging){ groupDragging = null; return; }
+  if(endDragging){ endDragging = null; activeGuides = []; render(); renderProps(); return; }
   if(pointDragging){ pointDragging = null; activeGuides = []; render(); return; }
   if(dragging){ dragging = null; activeGuides = []; render(); return; }
   if(draft && draft.type!=='line-free'){
@@ -1754,6 +1952,9 @@ resizeCanvasToFit();
 render();
 renderProps();
 renderSession();
+
+/* Redibujar el lienzo cuando la tipografía (Google Sans) haya cargado */
+if(document.fonts){ document.fonts.ready.then(()=>render()); }
 </script>
 </body>
 </html>
